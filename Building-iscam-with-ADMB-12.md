@@ -5,13 +5,18 @@ To build iSCAM, you will need to build ADMB from source. The requirements for th
 
 Clone the ADMB repository: https://github.com/admb-project/admb
 
-Make sure that the RTools path containing the **make.exe** command is on the **PATH**. For RTools 4.0 this will be **C:\rtools40\usr\bin**. To verify that it is correct, open a command window and type `where make`:
+Make sure that the RTools path containing the **make.exe** command is on the **PATH**. For RTools 4.0 this will be `C:\rtools40\usr\bin`. To verify that it is correct, open a command window and type `where make`:
 
 ```
 > where make
 > C:\rtools40\usr\bin\make.exe
 ```
 There may be other **make.exe**'s listed, but the first one **must** be the Rtools one.
+
+In a command window, make sure you are in the ADMB root directory and type `make`. It will take about 30-40 minutes to build ADMB from source.
+
+Once ADMB has built successfully, set up your environment variables so that you can compile iSCAM. You must have an environment variable called `ADMB_HOME` which contains the path where you cloned the ADMB source. For me this is `C:\github\admb`.
+The `PATH` environment variable must also contain `%ADMB_HOME%`.
 
 
 
