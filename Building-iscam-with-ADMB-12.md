@@ -1,4 +1,4 @@
-To build iSCAM, you will need to build ADMB from source. The rewuirements for this are:
+To build iSCAM, you will need to build ADMB from source. The requirements for this are:
 
 * R version 4.0.2 (2020-06-22) or greater
 * RTools version 4.0
@@ -11,7 +11,7 @@ Make sure that the RTools path containing the **make.exe** command is on the **P
 > where make
 > C:\rtools40\usr\bin\make.exe
 ```
-There may be other **make.exe** listed, but the first one **must** be the Rtools one.
+There may be other **make.exe**'s listed, but the first one **must** be the Rtools one.
 
 
 
