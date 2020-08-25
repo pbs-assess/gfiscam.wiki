@@ -15,7 +15,7 @@ and `where g++`:
 > where g++
 > C:\rtools40\mingw64\bin\g++.exe
 ```
-There may be other **make.exe**'s listed, but the first one **must** be the Rtools one.
+There may be other **make** and **g++** locations listed, but the first one **must** be the Rtools one.
 
 In a command window, make sure you are in the ADMB root directory and type `make`. It will take about 30-40 minutes to build ADMB from source.
 
