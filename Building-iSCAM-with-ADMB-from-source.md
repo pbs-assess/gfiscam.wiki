@@ -5,7 +5,7 @@ To build iSCAM, you will need to build ADMB from source. The requirements for th
 
 Clone the ADMB repository: https://github.com/admb-project/admb
 
-Make sure that the RTools paths containing the **make** and newest **g++** command are on the **PATH**. For RTools 4.0 this will be `C:\rtools40\usr\bin` and `C:\rtools40\mingw64\bin`. To verify that they is correct, open a command window and type `where make`:
+Make sure that the RTools paths containing the **make** and newest **g++** command are on the **PATH**. For RTools 4.0 this will be `C:\rtools40\usr\bin` and `C:\rtools40\mingw64\bin`. To verify that they is correct, open a command window and type `where make` (on MAC or Linux, type `which make`):
 ```
 > where make
 > C:\rtools40\usr\bin\make.exe
